@@ -1,0 +1,83 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head>    
+        <title>The Perfect Day Lab</title>    
+        <link rel="stylesheet" href="style.css"> 
+    </head> 
+    <body>    
+        <div class="particles"></div>    
+        <section id="intro" class="screen active">        
+            <div class="intro-content">            
+                <p class="eyebrow">AN EXPERIMENT IN HAPPINESS</p>            
+                <h1>What makes<br><span>a perfect day?</span></h1>            
+                <p class="intro-text">                
+                    Eight choices. Hundreds of possible combinations.                
+                    One day designed specifically for you.            
+                </p>            
+                <button id="startBtn" class="main-button">                
+                    Begin the experiment →            
+                </button>            
+                <p class="tiny-text">No right answers. Just your answers.</p>        
+            </div>    
+        </section>    
+        
+        <section id="quiz" class="screen">        
+            <div class="quiz-container">            
+                <div class="quiz-top">                
+                    <span id="questionNumber">01 / 08</span>                
+                    <div class="progress">                    
+                        <div id="progressBar"></div>                
+                    </div>            
+                </div>            
+                <div class="question-area">                
+                    <p id="questionCategory" class="eyebrow">YOUR MORNING</p>                
+                    <h2 id="question">Would your perfect morning start...</h2>                
+                    <p id="questionHint" class="pretty-font">                    
+                        First instinct. Don't overthink it.                
+                    </p>                
+                    <div id="answers" class="answers"></div>            
+                </div>            
+                <div class="tiny-text">                
+                    Your answers are quietly building your formula.            
+                </div>        
+            </div>    
+        </section>    
+        <section id="calculating" class="screen">        
+            <div class="calculating-content">            
+                   
+                <p class="eyebrow">ANALYSING YOUR CHOICES</p>            
+                <h2>Building your<br>perfect day...</h2>            
+                <div class="loading-line">                
+                    <div id="loadingBar"></div>            
+                </div>            
+                <p id="loadingText">Connecting the dots...</p>        
+            </div>    
+        </section>    
+        <section id="result" class="screen">        
+            <div class="result-container">            
+                <p class="eyebrow">EXPERIMENT COMPLETE</p>            
+                <h1>Your Perfect<br><span>Day Formula</span></h1>           
+                <p id="resultDescription" class="quote-font">                           
+                </p>            
+                <div id="scores" class="scores"></div>            
+                <div class="pretty-font">                
+                    <p class="eyebrow">GENERATED FOR YOU</p>                
+                    <h2>A day that feels like you.</h2>                
+                    <div id="timeline" class="pretty-font"></div>            
+                </div>            
+                <div class="final-message">                                
+                    <p id="finalQuote" class="quote-font">                        
+                    </p>            
+                </div>  
+                <p class="pretty-font"> </p>
+                    <section>                
+                        <button id="restartBtn" class="main-button">                
+                            Discover again ↻            
+                        </button>        
+                    </section>          
+            </div>    
+        </section>  
+  
+        <script src="script.js"></script> 
+    </body> 
+    </html>
